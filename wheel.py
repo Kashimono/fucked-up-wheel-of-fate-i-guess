@@ -6,9 +6,8 @@ class RiggedWheel:
     def __init__(self, root):
         self.root = root
         self.root.title("Wheel of Fate")
-        self.canvas = tk.Canvas(root, width=500, height=500, bg="white")
+        self.canvas = tk.Canvas(root, width=500, height=500, bg="white") #this is the change
         self.canvas.pack()
-
         
         self.options = [("Become a Femboy", "pink"), ("Cut your hair", "skyblue")]
         self.angles = [1, 359]  
